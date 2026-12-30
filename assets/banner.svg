@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Joan Calderon, Ingeniería de Sistemas de Información, gestión de proyectos TI">
+  <rect width="1200" height="340" rx="16" fill="#10263F"/>
+  <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <text x="64" y="138" font-size="62" font-weight="700" fill="#FFFFFF">Joan Calderon</text>
+    <text x="64" y="188" font-size="26" fill="#C9DAEA">Ingeniería de Sistemas de Información, UPC</text>
+    <rect x="64" y="220" width="56" height="5" rx="2.5" fill="#F2A65A"/>
+    <text x="64" y="266" font-size="24" fill="#F2A65A" font-weight="600">Gestión de proyectos TI y datos</text>
+    <g font-size="16" font-weight="600" fill="#C9DAEA">
+      <text x="722" y="62">Por hacer</text><text x="872" y="62">En curso</text><text x="1022" y="62">Listo</text>
+    </g>
+    <g fill="#1B3A5C"><rect x="710" y="78" width="134" height="222" rx="10"/><rect x="860" y="78" width="134" height="222" rx="10"/><rect x="1010" y="78" width="134" height="222" rx="10"/></g>
+    <g fill="#F5F8FB">
+      <rect x="722" y="90" width="110" height="58" rx="7"/>
+      <rect x="872" y="90" width="110" height="58" rx="7"/><rect x="872" y="158" width="110" height="58" rx="7"/>
+      <rect x="1022" y="90" width="110" height="58" rx="7"/><rect x="1022" y="158" width="110" height="58" rx="7"/><rect x="1022" y="226" width="110" height="58" rx="7"/>
+    </g>
+    <g fill="#9DB4C9"><rect x="734" y="121" width="70" height="7" rx="3.5"/><rect x="884" y="121" width="82" height="7" rx="3.5"/><rect x="884" y="189" width="60" height="7" rx="3.5"/><rect x="1034" y="121" width="78" height="7" rx="3.5"/><rect x="1034" y="189" width="64" height="7" rx="3.5"/><rect x="1034" y="257" width="82" height="7" rx="3.5"/></g>
+    <g><rect x="734" y="104" width="30" height="8" rx="4" fill="#8FA6BB"/><rect x="884" y="104" width="30" height="8" rx="4" fill="#F2A65A"/><rect x="884" y="172" width="30" height="8" rx="4" fill="#F2A65A"/><rect x="1034" y="104" width="30" height="8" rx="4" fill="#4FB286"/><rect x="1034" y="172" width="30" height="8" rx="4" fill="#4FB286"/><rect x="1034" y="240" width="30" height="8" rx="4" fill="#4FB286"/></g>
+  </g>
+</svg>
