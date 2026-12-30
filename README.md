@@ -4,14 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/joancalderon1809/project-management-platform"><img src="assets/proyectos.png" width="49%" alt="Project Management Platform: tablero, cronograma, costos y riesgos en un solo lugar"></a>
-  <a href="https://github.com/joancalderon1809/inventory-sales-system"><img src="assets/inventario.png" width="49%" alt="Inventory and Sales System: punto de venta, inventario y caja para negocios pequeños"></a>
+  <a href="https://joancalderon1809.github.io/process-mining-studio/"><img src="assets/mineria.png" width="49%" alt="Process Mining Studio: cómo funciona de verdad un proceso, desde sus registros"></a>
+  <a href="https://joancalderon1809.github.io/sql-plan-explorer/"><img src="assets/sql.png" width="49%" alt="SQL Plan Explorer: por qué una consulta es lenta y qué índice la mejora"></a>
+  <a href="https://joancalderon1809.github.io/project-management-platform/"><img src="assets/proyectos.png" width="49%" alt="Project Management Platform: tablero, cronograma, costos y riesgos"></a>
+  <a href="https://joancalderon1809.github.io/inventory-sales-system/"><img src="assets/inventario.png" width="49%" alt="Inventory and Sales System: punto de venta, inventario y caja"></a>
 </p>
 
-<p align="center">
-  <a href="https://joancalderon1809.github.io/project-management-platform/">Abrir Project Management</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://joancalderon1809.github.io/inventory-sales-system/">Abrir Inventory &amp; Sales</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/joancalderon1809">LinkedIn</a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/joancalderon1809">LinkedIn</a></p>
